@@ -158,8 +158,8 @@ amazon-sales-analysis/
 
 ## Author
 
-Bhumi
+Bhumika Dash
 
 B.Sc. Computer Science Student
 
-Aspiring AI & Data Analytics Engineer
+Aspiring Data Analytics 
